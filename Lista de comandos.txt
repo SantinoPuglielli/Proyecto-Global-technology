@@ -1,0 +1,15 @@
+Para poder correr el sistema abrir la ruta de la carpeta en cmd y pegar estos comandos(pueden ser pegados todos a la vez):
+cd entorno
+cd scripts
+activate
+cd..
+cd..
+cd web
+pip install -r requirements.txt
+python manage.py runserver
+
+
+Usuario para el admin: hector
+Contraseña:1234
+
+PD: Si hay problemas con el entorno virtual, elimine el que viene con la carpeta y cree uno nuevo con el siguiente comando en la carpeta raiz del proyecto(Rayo indumentaria): python -m venv .entorno
